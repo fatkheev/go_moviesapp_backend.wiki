@@ -42,5 +42,3 @@ _Для начала определим основные компоненты н
 
 ## Описание параметров и ответов в формате OpenAPI
 ...
-
-[Главная](https://github.com/fatkheev/go_moviesapp_backend/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F)
